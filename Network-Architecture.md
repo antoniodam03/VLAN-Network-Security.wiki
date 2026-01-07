@@ -8,7 +8,7 @@
 | VLAN ID | Name | Subnet (CIDR) | Description | Devices |
 | :--- | :--- | :--- | :--- | :--- |
 | **10** | `Amministrazione` | `192.168.1.0/26` | Administrative Staff | [cite_start]PC0, PC1, PC2, PC5 [cite: 164] |
-| **20** | `Laboratorio` | `192.168.1.64/26` | R&D and Servers | [cite_start]Laptop0-2, Server LAB [cite: 165] |
+| **20** | `Laboratorio` | `192.168.1.64/26` | Laboratory | [cite_start]Laptop0-2, Server LAB [cite: 165] |
 | **30** | `AulaFormazione` | `192.168.1.128/26` | Training/Classroom | [cite_start]PC3, PC4 [cite: 166] |
 | **40** | `Servizi` | `192.168.1.192/26` | Shared Resources | [cite_start]Printer, Laptop3 [cite: 167] |
 
