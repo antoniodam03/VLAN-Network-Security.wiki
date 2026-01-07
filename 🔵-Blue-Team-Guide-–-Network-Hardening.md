@@ -41,11 +41,12 @@ Description: Attackers can abuse the Dynamic Trunking Protocol (DTP) to negotiat
 
 ⚙️ Configuration Applied:
 
-Cisco CLI
+```Cisco CLI
 
 switchport mode access
 switchport nonegotiate
 
+```
 
 ✅ Effect:
 
@@ -61,14 +62,14 @@ Description: To mitigate Double Tagging attacks, the Native VLAN is moved from t
 
 ⚙️ Configuration Applied:
 
-Cisco CLI
+```cisco
 
 vlan 999
 name NativeVLAN_Blackhole
 !
 interface GigabitEthernet 0/1
  switchport trunk native vlan 999
-
+```
 
 
 ✅ Effect:
