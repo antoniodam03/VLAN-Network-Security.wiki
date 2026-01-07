@@ -22,7 +22,7 @@
 switchport port-security
 switchport port-security maximum 1
 switchport port-security violation restrict
-switchport port-security mac-address sticky '''
+switchport port-security mac-address sticky ```
 
 ✅ Effect:
 
