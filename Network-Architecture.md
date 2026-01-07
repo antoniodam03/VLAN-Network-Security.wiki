@@ -5,15 +5,13 @@ Logical separation is achieved through VLANs, allowing multiple isolated network
 <h2 data-start="695" data-end="724">VLAN Segmentation Strategy</h2>
 <p data-start="726" data-end="928">The network uses <strong data-start="743" data-end="771">IEEE 802.1Q VLAN tagging</strong> to divide the physical infrastructure into four logical networks.<br data-start="837" data-end="840">
 Each VLAN corresponds to a specific department and is mapped to a dedicated IPv4 subnet.</p>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex w-fit flex-col-reverse">
-VLAN ID | Name | Subnet (CIDR) | Description | Devices
--- | -- | -- | -- | --
-10 | Amministrazione | 192.168.1.0/26 | Administrative Staff | PC0, PC1, PC2, PC5
-20 | Laboratorio | 192.168.1.64/26 | Laboratory Network | Laptop0, Laptop1, Laptop2, Server LAB
-30 | AulaFormazione | 192.168.1.128/26 | Training / Classroom | PC3, PC4
-40 | Servizi | 192.168.1.192/26 | Shared Resources | Printer, Laptop3
-
-</div></div>
+| VLAN ID | Name | Subnet (CIDR) | Description | Devices |
+| :---: | :--- | :--- | :--- | :--- |
+| **10** | `Amministrazione` | `192.168.1.0/26` | Administrative Staff | PC0, PC1, PC2, PC5 |
+| **20** | `Laboratorio` | `192.168.1.64/26` | Laboratory Network | Laptop0, Laptop1, Laptop2, Server LAB |
+| **30** | `AulaFormazione` | `192.168.1.128/26` | Training / Classroom | PC3, PC4 |
+| **40** | `Servizi` | `192.168.1.192/26` | Shared Resources | Printer, Laptop3 |
+</div>
 <p data-start="1591" data-end="1752">This segmentation ensures that each department operates within its own <strong data-start="1662" data-end="1682">broadcast domain</strong>, limiting unnecessary traffic and improving isolation between groups.</p>
 <hr data-start="1754" data-end="1757">
 <h2 data-start="1759" data-end="1790">Addressing Plan (Subnetting)</h2>
