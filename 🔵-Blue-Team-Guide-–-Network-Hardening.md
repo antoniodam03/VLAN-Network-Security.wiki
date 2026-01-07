@@ -6,8 +6,8 @@
 
 ### 🎯 Scope and Objectives
 
-[cite_start]The objective of this phase is to mitigate the vulnerabilities identified during the Red Team assessment by implementing **Layer 2 security controls** on the switching infrastructure[cite: 381, 407].
-[cite_start]All countermeasures follow Cisco IOS best practices and are designed to strengthen the network posture without disrupting legitimate traffic flow[cite: 407].
+The objective of this phase is to mitigate the vulnerabilities identified during the Red Team assessment by implementing **Layer 2 security controls** on the switching infrastructure.
+[cite_start]All countermeasures follow Cisco IOS best practices and are designed to strengthen the network posture without disrupting legitimate traffic flow.
 
 ---
 
@@ -15,7 +15,7 @@
 
 #### 1. Port Security (MAC Flooding Mitigation)
 
-**Description:** Port Security limits the number of MAC addresses allowed on an access port. [cite_start]This prevents an attacker from flooding the switch with fake source addresses to saturate the CAM table[cite: 398, 626].
+**Description:** Port Security limits the number of MAC addresses allowed on an access port.This prevents an attacker from flooding the switch with fake source addresses to saturate the CAM table.
 
 **⚙️ Configuration Applied:**
 ```cisco
